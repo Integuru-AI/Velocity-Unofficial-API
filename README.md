@@ -4,7 +4,7 @@ Unofficial Python integrations for velocity.
 
 ## Integrations
 
-- `velocity_get_velocity_crm_aml_enrichment.py` - `get_velocity_crm_aml_enrichment` (126 live events).
+- `velocity_get_velocity_crm_aml_enrichment.py` - `get_velocity_crm_aml_enrichment`.
 
 ## Usage
 
